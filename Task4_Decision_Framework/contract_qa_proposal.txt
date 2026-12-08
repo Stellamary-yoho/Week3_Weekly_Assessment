@@ -1,0 +1,74 @@
+
+WEEK 3 WEEKLY ASSESSMENT
+TASK 4 – TECHNICAL PROPOSAL
+
+TITLE: GROUNDED QUESTION ANSWERING FOR A 60-PAGE CONTRACT
+
+1. BUSINESS PROBLEM
+
+Employees need to search a 60-page contract to find important clauses and understand contract-related information. Manual searching takes time and may cause important clauses to be missed. A general chatbot may also provide answers that are not supported by the approved contract.
+
+2. RECOMMENDED APPROACH
+
+I recommend building a Retrieval-Augmented Generation (RAG) prototype.
+
+The system will:
+- Extract text from the approved contract PDF.
+- Preserve page numbers and clause headings.
+- Divide the contract into smaller overlapping sections.
+- Generate embeddings and store them in a searchable index.
+- Retrieve relevant contract sections for each user question.
+- Send the retrieved information to a language model.
+- Generate answers with page numbers or clause references.
+- State clearly when the contract does not contain enough information.
+
+3. DATA REQUIREMENTS
+
+The system requires:
+- One approved and searchable contract PDF.
+- Contract page numbers and clause headings.
+- An approved glossary or definitions, if available.
+- Representative user questions.
+- Expert-verified reference answers.
+
+Access permissions, document versions and confidential information must be checked before processing.
+
+4. EVALUATION METRICS AND TARGETS
+
+Prepare a test set containing at least 30 representative questions.
+
+Proposed targets:
+- Answer correctness: At least 90%.
+- Citation correctness: At least 95%.
+- Unanswerable questions: Measure how often the system correctly states that information is unavailable.
+
+A legal or contract expert should verify the expected answers and supporting passages.
+
+These are proposed targets, not achieved results.
+
+5. ESTIMATED BUILD TIME
+
+Approximately 5–7 working days for a limited prototype.
+
+Activities:
+- Document extraction and preparation.
+- Text chunking and indexing.
+- Retrieval and answer generation.
+- Testing and evaluation.
+- Demonstration.
+
+Production deployment and security review may require additional time.
+
+6. KEY TRADE-OFFS
+
+- RAG improves answer grounding and traceability but depends on document extraction and retrieval quality.
+- Smaller text sections may improve search precision but can lose important context.
+- Larger sections preserve context but may include irrelevant information.
+- Hosted models can reduce setup effort but introduce usage costs and data-handling considerations.
+- Human review is still required for important legal interpretations.
+
+7. FINAL RECOMMENDATION
+
+Proceed with a controlled RAG prototype using one approved contract, citation-based answers and an expert-reviewed evaluation set.
+
+The system should not be released as an autonomous legal decision-making tool. Important contract interpretations must be reviewed by a human expert.

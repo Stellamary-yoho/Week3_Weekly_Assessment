@@ -1,0 +1,41 @@
+text,category
+Invoice amount is incorrect,Billing
+I was charged twice,Billing
+Ticket description not provided 1,Billing
+Need a copy of my invoice,Billing
+Refund is not received,Billing
+Subscription renewal amount is wrong,Billing
+Please update my billing address,Billing
+Ticket description not provided 2,Billing
+Extra charges on my invoice,Billing
+I need outstanding balance details,Billing
+Invoice total does not match,Billing
+Payment confirmation is missing,Billing
+Ticket description not provided 3,Technical
+Website is loading very slowly,Technical
+Error while uploading documents,Technical
+Mobile application crashes,Technical
+Search feature is not working,Technical
+Dashboard is not loading,Technical
+Server connection error appears,Technical
+Password reset page is not opening,Technical
+Report download is not working,Billing
+Unable to connect to VPN,Technical
+Page freezes after submission,Technical
+Email notification is not received,Technical
+I cannot log in to my account,Account
+Please unlock my account,Account
+I want to update my profile,Account
+My account has been disabled,Account
+Change my registered phone number,Account
+I forgot my username,Account
+Please activate my account,Billing
+Change my registered email,Account
+Profile details are not saving,Account
+I cannot access account settings,Account
+Deactivate my old account,Account
+I need to change my password,Account
+Account verification link expired,Account
+My user role is missing,Account
+Ticket description not provided 4,Billing
+Ticket description not provided 5,Billing

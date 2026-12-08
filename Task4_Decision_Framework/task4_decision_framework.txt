@@ -1,0 +1,126 @@
+
+WEEK 3 WEEKLY ASSESSMENT
+TASK 4 – DECISION FRAMEWORK
+
+1. GST CALCULATION ON INVOICES
+
+Input Type:
+Structured invoice data, including taxable amount, GST rate and invoice line items.
+
+Output Type:
+GST amount and final invoice total.
+
+Constraints:
+- Latency: Low; calculation should be quick.
+- Cost: Low.
+- Explainability: High; calculations must be clear and auditable.
+
+Tool Choice:
+Use Python calculation code or a validated tax calculation engine.
+
+Human Review:
+A human should review disputed tax cases, exceptions and changes in tax rules.
+
+AI Should NOT Be Used:
+Do not use generative AI to decide statutory GST rates or replace validated tax calculations.
+
+
+2. CURRENT LEAVE BALANCE OF AN EMPLOYEE
+
+Input Type:
+Employee ID and approved leave transactions from the HR system.
+
+Output Type:
+Current leave balance and leave transaction details.
+
+Constraints:
+- Latency: Fast response.
+- Cost: Low.
+- Explainability: High; the balance must come from the official HR records.
+
+Tool Choice:
+Use SQL queries or an authorized HR system API.
+
+Human Review:
+HR should review mismatched or disputed leave records.
+
+AI Should NOT Be Used:
+Do not allow an AI model to invent leave balances or access employee records without authorization.
+
+
+3. RANKING RESUMES FOR A ROLE
+
+Input Type:
+Resume details and job-related selection criteria.
+
+Output Type:
+Evidence-based candidate shortlist and matching scores.
+
+Constraints:
+- Latency: Moderate.
+- Cost: Moderate.
+- Explainability: High; recruiters should understand the ranking criteria.
+- Fairness: Important.
+
+Tool Choice:
+Use structured screening criteria and AI-assisted skill extraction with ranking support.
+
+Human Review:
+A recruiter must review the shortlist and make the final hiring decision.
+
+AI Should NOT Be Used:
+Do not allow fully automated hiring or rejection decisions. Do not rank candidates using protected personal characteristics.
+
+
+4. ANSWERING QUESTIONS FROM A 60-PAGE CONTRACT
+
+Input Type:
+Contract PDF, clauses, tables and user questions.
+
+Output Type:
+Answers with page numbers, clause references and uncertainty information.
+
+Constraints:
+- Latency: Moderate.
+- Cost: Moderate.
+- Explainability: Very high; answers must include supporting contract references.
+- Accuracy: High.
+
+Tool Choice:
+Use Retrieval-Augmented Generation (RAG). Extract contract text, divide it into sections, retrieve relevant passages and generate answers with citations.
+
+Human Review:
+A legal or business expert must review important contract interpretations and high-impact answers.
+
+AI Should NOT Be Used:
+Do not treat AI responses as legal advice. Do not accept answers without supporting contract references.
+
+
+5. FORECASTING NEXT MONTH'S SALES
+
+Input Type:
+Historical sales data by date, product and region, including promotions and seasonal information.
+
+Output Type:
+Next month's sales forecast with estimated ranges.
+
+Constraints:
+- Latency: Batch processing is acceptable.
+- Cost: Moderate.
+- Explainability: Important; business users should understand the factors affecting the forecast.
+
+Tool Choice:
+Use statistical time-series forecasting as a baseline and compare it with machine learning forecasting.
+
+Human Review:
+Sales and finance teams should review unusual events and forecasts before making business decisions.
+
+AI Should NOT Be Used:
+Do not depend only on AI when historical data is insufficient or market conditions have changed.
+
+
+FINAL OBSERVATION
+
+Different business problems require different tools.
+
+Deterministic calculations should use validated calculation code. Employee information should come from authorized systems. AI can support document searching, resume analysis and forecasting, but human review is important for high-impact decisions.

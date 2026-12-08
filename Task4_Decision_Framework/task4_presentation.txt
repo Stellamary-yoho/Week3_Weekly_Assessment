@@ -1,0 +1,52 @@
+
+WEEK 3 WEEKLY ASSESSMENT
+TASK 4 – THREE-MINUTE PRESENTATION
+
+1. INTRODUCTION
+
+Our project focuses on answering questions from a 60-page contract. Employees spend time searching long documents to find important information. We need a faster and more reliable solution.
+
+2. PROPOSED SOLUTION
+
+I recommend using Retrieval-Augmented Generation, also called RAG.
+
+First, we extract the contract text and divide it into smaller sections. Then we create embeddings and store them in a searchable index.
+
+When a user asks a question, the system searches for relevant contract sections and generates an answer using that information.
+
+The answer will include page numbers or clause references.
+
+3. DATA AND EVALUATION
+
+We need an approved contract PDF, representative questions and expert-verified answers.
+
+We will test at least 30 questions.
+
+Our proposed targets are:
+- 90% answer correctness.
+- 95% citation correctness.
+
+4. RISKS AND CONTROLS
+
+We must protect confidential contract information and verify document access permissions.
+
+Important legal interpretations must be reviewed by a human expert.
+
+The system should clearly say when sufficient information is unavailable.
+
+5. CONCLUSION
+
+I recommend developing a limited prototype first, testing its accuracy and improving it based on the results.
+
+The solution can reduce manual searching and help employees find contract information more efficiently.
+
+
+QUESTION: WHY NOT JUST ASK CHATGPT?
+
+A general ChatGPT conversation may not have access to the approved contract or know which version is correct.
+
+It may also generate answers without proper page references.
+
+Our proposed RAG solution connects to the approved contract, retrieves relevant information, provides page citations and controls document access.
+
+ChatGPT or another language model can still be used to generate answers, but retrieval, security, evaluation and human review make the solution more reliable for business use.
